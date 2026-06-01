@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+
+.paddle_deps/
+storage/
+
+analysis/
+
+downloads/*
+!downloads/*.json
+
+.env
+.env.*
+*.log
+*.tmp

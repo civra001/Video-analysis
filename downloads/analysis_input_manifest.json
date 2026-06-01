@@ -1,0 +1,3466 @@
+{
+  "batch_id": "batch_20260521_071203",
+  "created_at": "2026-05-21T07:12:03-03:00",
+  "source": {
+    "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv",
+    "download_root": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos"
+  },
+  "summary": {
+    "total": 50,
+    "ready": 13,
+    "skipped": 37,
+    "failed": 0
+  },
+  "items": [
+    {
+      "analysis_task_id": "analysis_task_001",
+      "video_id": "video_001",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@joyceknf/video/7639617549507841298",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 1
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\001_joyce_knf_16300000_7639617549507841298\\001_joyce_knf_16300000_7639617549507841298.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 106.18775,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "joyce_knf",
+        "creator_id": "joyceknf",
+        "profile_url": "https://www.tiktok.com/@joyceknf",
+        "avatar_url": "https://s.500fd.com/tt_author/a0a7547d034d97ac85669d17dfbe244f~tplv-tiktokx-cropcenter:720:720.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 3825986
+      },
+      "video_meta": {
+        "title": "WADUHHH !! Yang mau parfum cowok isi 6 botol ini, mumpung harga lagi turun udah dapat free ongkir bisa cod yang mau bisa co dikeranjang kuning",
+        "publish_time": "2026-05-14 13:37",
+        "video_duration_raw": "00:01:46",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639617549507841298",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/7007565556015973378"
+      },
+      "metrics": {
+        "play_count": 16300000,
+        "like_count": 198800,
+        "comment_count": 1115,
+        "share_count": null,
+        "engagement_rate": 0.0124
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\001_joyce_knf_16300000_7639617549507841298",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\001_joyce_knf_16300000_7639617549507841298\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\001_joyce_knf_16300000_7639617549507841298\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_002",
+      "video_id": "video_002",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@jordantheodore/video/7640286394413370655",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 2
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\002_Jordan_Theodore_14400000_7640286394413370655\\002_Jordan_Theodore_14400000_7640286394413370655.mp4",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 49.015873,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Jordan Theodore",
+        "creator_id": "jordantheodore",
+        "profile_url": "https://www.tiktok.com/@jordantheodore",
+        "avatar_url": "https://s.500fd.com/tt_author/7c79ec92dcb3cf7eac5dc017a1d5a07d~tplv-tiktokx-cropcenter:720:720.jpeg",
+        "country": "US",
+        "category": "美妆",
+        "followers": 282702
+      },
+      "video_meta": {
+        "title": "ughhh🫠 #robotvacuum #vacuum #cleaning #sharkiqrobot #cleantok",
+        "publish_time": "2026-05-16 08:53",
+        "video_duration_raw": "00:00:49",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7640286394413370655",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6847927887837676549"
+      },
+      "metrics": {
+        "play_count": 14400000,
+        "like_count": 92200,
+        "comment_count": 322,
+        "share_count": null,
+        "engagement_rate": 0.0070999999999999995
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\002_Jordan_Theodore_14400000_7640286394413370655",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\002_Jordan_Theodore_14400000_7640286394413370655\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\002_Jordan_Theodore_14400000_7640286394413370655\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "ready",
+        "error_reason": "",
+        "skip_reason": "",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_003",
+      "video_id": "video_003",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@intheafterglows/video/7639592363219832082",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 3
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\003_intheafterglows_9300000_7639592363219832082\\003_intheafterglows_9300000_7639592363219832082.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 55.118313,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "intheafterglows",
+        "creator_id": "intheafterglows",
+        "profile_url": "https://www.tiktok.com/@intheafterglows",
+        "avatar_url": "https://s.500fd.com/tt_author/ad53d9560ad36620dc0e3744b2ac511a~c5_300x300.jpeg",
+        "country": "TH",
+        "category": "美妆",
+        "followers": 116089
+      },
+      "video_meta": {
+        "title": "ครีมตัวแรกที่มีเมลาซิล!!! ใครผิวหมองคล้ำ ไม่กระจ่างใส เชิญทางนี้ L'Oreal Paris Glycolic-Bright Matte Luminizing Cream⭐️ #LOrealParisTH #MatteLuminizingCream #ครีมแมทโกลว์ #skincare",
+        "publish_time": "2026-05-14 12:00",
+        "video_duration_raw": "00:00:55",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639592363219832082",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/7107972188321842203"
+      },
+      "metrics": {
+        "play_count": 9300000,
+        "like_count": 13500,
+        "comment_count": 161,
+        "share_count": null,
+        "engagement_rate": 0.0016
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\003_intheafterglows_9300000_7639592363219832082",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\003_intheafterglows_9300000_7639592363219832082\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\003_intheafterglows_9300000_7639592363219832082\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_004",
+      "video_id": "video_004",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@yok_jittraphan/video/7639741340930018568",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 4
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\004_Yok_jittraphan_หยกทอง_yokthong_8983595_7639741340930018568\\004_Yok_jittraphan_หยกทอง_yokthong_8983595_7639741340930018568.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 25.469375,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Yok_jittraphan หยกทอง yokthong",
+        "creator_id": "yok_jittraphan",
+        "profile_url": "https://www.tiktok.com/@yok_jittraphan",
+        "avatar_url": "https://s.500fd.com/tt_author/7a6d7e870fe2762b636ed1e015529ff7~tplv-tiktokx-cropcenter:720:720.jpeg",
+        "country": "TH",
+        "category": "美妆",
+        "followers": 3726502
+      },
+      "video_meta": {
+        "title": "บ้านไกลได้10,000฿",
+        "publish_time": "2026-05-14 21:38",
+        "video_duration_raw": "00:00:25",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639741340930018568",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6536454397521133570"
+      },
+      "metrics": {
+        "play_count": 8983595,
+        "like_count": 109265,
+        "comment_count": 333,
+        "share_count": null,
+        "engagement_rate": 0.0138
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\004_Yok_jittraphan_หยกทอง_yokthong_8983595_7639741340930018568",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\004_Yok_jittraphan_หยกทอง_yokthong_8983595_7639741340930018568\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\004_Yok_jittraphan_หยกทอง_yokthong_8983595_7639741340930018568\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_005",
+      "video_id": "video_005",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@matchacihhh5/video/7640069062361500935",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 5
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\005_Mirnaa🧚🏻_5100000_7640069062361500935\\005_Mirnaa🧚🏻_5100000_7640069062361500935.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 49.084063,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Mirnaa🧚🏻",
+        "creator_id": "matchacihhh5",
+        "profile_url": "https://www.tiktok.com/@matchacihhh5",
+        "avatar_url": "https://s.500fd.com/tt_author/7e10e318cb17d72a227b2d7e76cf2b66~c5_720x720.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 86758
+      },
+      "video_meta": {
+        "title": "Siang👩🏿 malem👱🏻‍♀️,tim lebih suka makeup malem mana suaranya🕺🏼 #zoommakeup #malem #siang #makeup #acneproneskin",
+        "publish_time": "2026-05-15 18:50",
+        "video_duration_raw": "00:00:11",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7640069062361500935",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6668472723973341186"
+      },
+      "metrics": {
+        "play_count": 5100000,
+        "like_count": 68400,
+        "comment_count": 1801,
+        "share_count": null,
+        "engagement_rate": 0.015600000000000001
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\005_Mirnaa🧚🏻_5100000_7640069062361500935",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\005_Mirnaa🧚🏻_5100000_7640069062361500935\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\005_Mirnaa🧚🏻_5100000_7640069062361500935\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_006",
+      "video_id": "video_006",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@piper_lifeee/video/7640001996631575821",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 6
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\006_Piper_lifeee_3700000_7640001996631575821\\006_Piper_lifeee_3700000_7640001996631575821.mp4",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 36.966667,
+        "resolution": "1080x1920",
+        "fps": 29.837691614066728,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Piper_lifeee",
+        "creator_id": "piper_lifeee",
+        "profile_url": "https://www.tiktok.com/@piper_lifeee",
+        "avatar_url": "https://s.500fd.com/tt_author/4920d5a7f317de5268df06e67a5ba393~c5_720x720.jpeg",
+        "country": "US",
+        "category": "美妆",
+        "followers": 7835
+      },
+      "video_meta": {
+        "title": "8 viral squishies in one box and somehow the price is still this low 😳✨ #squishy #squishytoy #StressRelief #tiktokshopfinds #viraltoys",
+        "publish_time": "2026-05-15 14:31",
+        "video_duration_raw": "00:00:36",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7640001996631575821",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6970526126431372294"
+      },
+      "metrics": {
+        "play_count": 3700000,
+        "like_count": 63900,
+        "comment_count": 371,
+        "share_count": null,
+        "engagement_rate": 0.0196
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\006_Piper_lifeee_3700000_7640001996631575821",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\006_Piper_lifeee_3700000_7640001996631575821\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\006_Piper_lifeee_3700000_7640001996631575821\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "ready",
+        "error_reason": "",
+        "skip_reason": "",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_007",
+      "video_id": "video_007",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@laneige_id/video/7639966524354104584",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 7
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\007_Laneige_Indonesia_Official_3500000_7639966524354104584\\007_Laneige_Indonesia_Official_3500000_7639966524354104584.m4a",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 187.053855,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Laneige Indonesia Official",
+        "creator_id": "laneige_id",
+        "profile_url": "https://www.tiktok.com/@laneige_id",
+        "avatar_url": "https://s.500fd.com/tt_author/953224f9f21489f3216c8166a727c764~tplv-tiktokx-cropcenter:300:300.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 647413
+      },
+      "video_meta": {
+        "title": "🥳 TIKTOK BRAND DAY ALMOST HERE🥳 💰 Save up to 60%  🎟️ Vouchers up to 80k  🎁 Extra Gift worth up to 960k Periode: 18 - 19 May 2026 #Laneige #LaneigeID #Kbeauty #TheSkinResetEra #TIKTOKBRANDDAY",
+        "publish_time": "2026-05-15 12:12",
+        "video_duration_raw": "00:00:12",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639966524354104584",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6933112289071744002"
+      },
+      "metrics": {
+        "play_count": 3500000,
+        "like_count": 1921,
+        "comment_count": 7,
+        "share_count": null,
+        "engagement_rate": 0.0005
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\007_Laneige_Indonesia_Official_3500000_7639966524354104584",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\007_Laneige_Indonesia_Official_3500000_7639966524354104584\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\007_Laneige_Indonesia_Official_3500000_7639966524354104584\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_008",
+      "video_id": "video_008",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@bbydreamer93/video/7639318545263824149",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 8
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\008_Mut✧˖°_3400000_7639318545263824149\\008_Mut✧˖°_3400000_7639318545263824149.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 27.742,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Mut✧˖°",
+        "creator_id": "bbydreamer93",
+        "profile_url": "https://www.tiktok.com/@bbydreamer93",
+        "avatar_url": "https://s.500fd.com/tt_author/a34d0cd76629a3696f7d1f9e59cb8e9c~c5_720x720.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 168968
+      },
+      "video_meta": {
+        "title": "#concealerhack #concealer",
+        "publish_time": "2026-05-14 11:29",
+        "video_duration_raw": "00:00:14",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639318545263824149",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6992935584222151706"
+      },
+      "metrics": {
+        "play_count": 3400000,
+        "like_count": 37000,
+        "comment_count": 210,
+        "share_count": null,
+        "engagement_rate": 0.0116
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\008_Mut✧˖°_3400000_7639318545263824149",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\008_Mut✧˖°_3400000_7639318545263824149\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\008_Mut✧˖°_3400000_7639318545263824149\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_009",
+      "video_id": "video_009",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@cinta.allfaro/video/7639793188076637461",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 9
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\009_Cinta_&_Allfaro_3100000_7639793188076637461\\009_Cinta_&_Allfaro_3100000_7639793188076637461.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 59.324063,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Cinta & Allfaro",
+        "creator_id": "cinta.allfaro",
+        "profile_url": "https://www.tiktok.com/@cinta.allfaro",
+        "avatar_url": "https://s.500fd.com/tt_author/03818652ca5a9c7d3c578bf6f47f9c1f~tplv-tiktokx-cropcenter:100:100.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 2923372
+      },
+      "video_meta": {
+        "title": "dulu geli kalii liat ketiak istri skrng berhasil bkin glowup lagi 😃🫶🏻",
+        "publish_time": "2026-05-15 00:59",
+        "video_duration_raw": "00:00:59",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639793188076637461",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6859741874237457410"
+      },
+      "metrics": {
+        "play_count": 3100000,
+        "like_count": 63600,
+        "comment_count": 233,
+        "share_count": null,
+        "engagement_rate": 0.022000000000000002
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\009_Cinta_&_Allfaro_3100000_7639793188076637461",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\009_Cinta_&_Allfaro_3100000_7639793188076637461\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\009_Cinta_&_Allfaro_3100000_7639793188076637461\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_010",
+      "video_id": "video_010",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@sr2796_/video/7639680356530097428",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 10
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\010_Papi_kingkong_&_mami_💦_3000000_7639680356530097428\\010_Papi_kingkong_&_mami_💦_3000000_7639680356530097428.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 196.048938,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Papi kingkong & mami 💦",
+        "creator_id": "sr2796_",
+        "profile_url": "https://www.tiktok.com/@sr2796_",
+        "avatar_url": "https://s.500fd.com/tt_author/fa4140b9762faad7639e10f517193624~tplv-tiktokx-cropcenter:100:100.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 844818
+      },
+      "video_meta": {
+        "title": "kumatan papi ini 😤 ❌ FAKE BODY ❌ #renapro #batuginjal @RenaPro Official",
+        "publish_time": "2026-05-14 17:41",
+        "video_duration_raw": "00:03:16",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639680356530097428",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6779184076425282561"
+      },
+      "metrics": {
+        "play_count": 3000000,
+        "like_count": 35700,
+        "comment_count": 297,
+        "share_count": null,
+        "engagement_rate": 0.0123
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\010_Papi_kingkong_&_mami_💦_3000000_7639680356530097428",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\010_Papi_kingkong_&_mami_💦_3000000_7639680356530097428\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\010_Papi_kingkong_&_mami_💦_3000000_7639680356530097428\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_011",
+      "video_id": "video_011",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@alaa.sabillaa/video/7640010692912762119",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 11
+      },
+      "media": {
+        "local_video_path": "",
+        "media_type": "video",
+        "download_status": "failed",
+        "duration": null,
+        "resolution": null,
+        "fps": null,
+        "has_audio": null
+      },
+      "creator": {
+        "nickname": "alaa.sabillaa",
+        "creator_id": "alaa.sabillaa",
+        "profile_url": "https://www.tiktok.com/@alaa.sabillaa",
+        "avatar_url": "https://s.500fd.com/tt_author/e3cf42446fbf816b8118c270ca709a35~tplv-tiktokx-cropcenter:720:720.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 350022
+      },
+      "video_meta": {
+        "title": "waktunya maskeran #chierrabeauty",
+        "publish_time": "2026-05-15 15:03",
+        "video_duration_raw": "00:00:18",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7640010692912762119",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6807694377369551874"
+      },
+      "metrics": {
+        "play_count": 3000000,
+        "like_count": 188700,
+        "comment_count": 1001,
+        "share_count": null,
+        "engagement_rate": 0.0802
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\011_alaa.sabillaa_3000000_7640010692912762119",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\011_alaa.sabillaa_3000000_7640010692912762119\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\011_alaa.sabillaa_3000000_7640010692912762119\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "yt-dlp returned no video info. The link may be invalid or unavailable.",
+        "skip_reason": "download_failed",
+        "updated_at": "2026-05-21T06:45:52"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_012",
+      "video_id": "video_012",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@kkalieb/video/7639157812630768926",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 12
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\012_kalie_brennan_2800000_7639157812630768926\\012_kalie_brennan_2800000_7639157812630768926.mp4",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 46.997007,
+        "resolution": "1080x1920",
+        "fps": 30.266429840142095,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "kalie brennan",
+        "creator_id": "kkalieb",
+        "profile_url": "https://www.tiktok.com/@kkalieb",
+        "avatar_url": "https://s.500fd.com/tt_author/464e941c22ba5432b8dac159de1adc09~tplv-tiktokx-cropcenter:100:100.jpeg",
+        "country": "US",
+        "category": "美妆",
+        "followers": 222441
+      },
+      "video_meta": {
+        "title": "",
+        "publish_time": "2026-05-14 10:33",
+        "video_duration_raw": "00:00:47",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639157812630768926",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/7066662442167845935"
+      },
+      "metrics": {
+        "play_count": 2800000,
+        "like_count": 33900,
+        "comment_count": 50,
+        "share_count": null,
+        "engagement_rate": 0.0123
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\012_kalie_brennan_2800000_7639157812630768926",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\012_kalie_brennan_2800000_7639157812630768926\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\012_kalie_brennan_2800000_7639157812630768926\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "ready",
+        "error_reason": "",
+        "skip_reason": "",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_013",
+      "video_id": "video_013",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@sambaabee/video/7639991668720192789",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 13
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\013_Sam_2800000_7639991668720192789\\013_Sam_2800000_7639991668720192789.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 60.081625,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Sam",
+        "creator_id": "sambaabee",
+        "profile_url": "https://www.tiktok.com/@sambaabee",
+        "avatar_url": "https://s.500fd.com/tt_author/d20d922162681c0a2983f62193fdc91f~tplv-tiktokx-cropcenter:1080:1080.jpeg",
+        "country": "VN",
+        "category": "美妆",
+        "followers": 279544
+      },
+      "video_meta": {
+        "title": "Bà nào chê nữa tui chịu nha, sài quá trắng luôn #HANAKO #kemhanako #facetrangda",
+        "publish_time": "2026-05-15 13:49",
+        "video_duration_raw": "00:00:14",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639991668720192789",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/7238619826355307525"
+      },
+      "metrics": {
+        "play_count": 2800000,
+        "like_count": 31000,
+        "comment_count": 599,
+        "share_count": null,
+        "engagement_rate": 0.0115
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\013_Sam_2800000_7639991668720192789",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\013_Sam_2800000_7639991668720192789\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\013_Sam_2800000_7639991668720192789\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_014",
+      "video_id": "video_014",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@247nguyensytan/video/7639659568024292629",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 14
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\014_Nguyễn_Sỹ_Tân_2670052_7639659568024292629\\014_Nguyễn_Sỹ_Tân_2670052_7639659568024292629.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 39.601625,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Nguyễn Sỹ Tân",
+        "creator_id": "247nguyensytan",
+        "profile_url": "https://www.tiktok.com/@247nguyensytan",
+        "avatar_url": "https://s.500fd.com/tt_author/264ce3295c0ef870c556160dcc94e3c7~tplv-tiktokx-cropcenter:720:720.jpeg",
+        "country": "VN",
+        "category": "美妆",
+        "followers": 26825
+      },
+      "video_meta": {
+        "title": "Z đó tối là ngủ không á",
+        "publish_time": "2026-05-14 16:21",
+        "video_duration_raw": "00:00:39",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639659568024292629",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6538288838938312706"
+      },
+      "metrics": {
+        "play_count": 2670052,
+        "like_count": 107351,
+        "comment_count": 367,
+        "share_count": null,
+        "engagement_rate": 0.0452
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\014_Nguyễn_Sỹ_Tân_2670052_7639659568024292629",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\014_Nguyễn_Sỹ_Tân_2670052_7639659568024292629\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\014_Nguyễn_Sỹ_Tân_2670052_7639659568024292629\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_015",
+      "video_id": "video_015",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@dealsfordayzz/video/7639909197278203150",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 15
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\015_Adam_2500000_7639909197278203150\\015_Adam_2500000_7639909197278203150.mp4",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 58.839365,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Adam",
+        "creator_id": "dealsfordayzz",
+        "profile_url": "https://www.tiktok.com/@dealsfordayzz",
+        "avatar_url": "https://s.500fd.com/tt_author/29a8f014d9e932e6cb0650d1b0e5a1ee~tplv-tiktokx-cropcenter:300:300.jpeg",
+        "country": "US",
+        "category": "美妆",
+        "followers": 101916
+      },
+      "video_meta": {
+        "title": "He hasn’t pulled since #dog #dogharness #dogleash",
+        "publish_time": "2026-05-15 08:30",
+        "video_duration_raw": "00:00:58",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639909197278203150",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/7165335608620631083"
+      },
+      "metrics": {
+        "play_count": 2500000,
+        "like_count": 24100,
+        "comment_count": 372,
+        "share_count": null,
+        "engagement_rate": 0.011399999999999999
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\015_Adam_2500000_7639909197278203150",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\015_Adam_2500000_7639909197278203150\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\015_Adam_2500000_7639909197278203150\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "ready",
+        "error_reason": "",
+        "skip_reason": "",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_016",
+      "video_id": "video_016",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@trucswatchson/video/7640801139604131079",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 16
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\016_Trúc_swatch_son_𐙚₊˚_2200000_7640801139604131079\\016_Trúc_swatch_son_𐙚₊˚_2200000_7640801139604131079.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 210.964875,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Trúc swatch son 𐙚₊˚",
+        "creator_id": "trucswatchson",
+        "profile_url": "https://www.tiktok.com/@trucswatchson",
+        "avatar_url": "https://s.500fd.com/tt_author/37974bb6820b9749619a4e68790dc6d0~tplv-tiktokx-cropcenter:100:100.jpeg",
+        "country": "VN",
+        "category": "美妆",
+        "followers": 14500
+      },
+      "video_meta": {
+        "title": "Các vợ có mún anh thử thim kiểu nào ko 🧏🏻‍♂️ #migia #ganmi #misankeo #fyb",
+        "publish_time": "2026-05-17 18:10",
+        "video_duration_raw": "00:00:30",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7640801139604131079",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/7199900755908871195"
+      },
+      "metrics": {
+        "play_count": 2200000,
+        "like_count": 57300,
+        "comment_count": 138,
+        "share_count": null,
+        "engagement_rate": 0.0273
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\016_Trúc_swatch_son_𐙚₊˚_2200000_7640801139604131079",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\016_Trúc_swatch_son_𐙚₊˚_2200000_7640801139604131079\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\016_Trúc_swatch_son_𐙚₊˚_2200000_7640801139604131079\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_017",
+      "video_id": "video_017",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@lustrous.aura/video/7640326014765190413",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 17
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\017_Jo_Pinay_🌸_UGC_&_Beauty_2100000_7640326014765190413\\017_Jo_Pinay_🌸_UGC_&_Beauty_2100000_7640326014765190413.mp4",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 58.884354,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Jo Pinay 🌸 | UGC & Beauty",
+        "creator_id": "lustrous.aura",
+        "profile_url": "https://www.tiktok.com/@lustrous.aura",
+        "avatar_url": "https://s.500fd.com/tt_author/a3a3f5c03431c524c8b93dfe9aa6147d~tplv-tiktokx-cropcenter:100:100.jpeg",
+        "country": "US",
+        "category": "美妆",
+        "followers": 5600
+      },
+      "video_meta": {
+        "title": "Replying to @TaurusThriving Agrees that the @The Beauty SunShade is nicer and convenient! ✨🤏🏽  🛍️ LINKED HERE #beautysunshade #caressentials #summervibes #tiktokshopcreatorpicks #tiktokshopsummerturnup",
+        "publish_time": "2026-05-16 11:27",
+        "video_duration_raw": "00:00:58",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7640326014765190413",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6914367790796276741"
+      },
+      "metrics": {
+        "play_count": 2100000,
+        "like_count": 36700,
+        "comment_count": 195,
+        "share_count": null,
+        "engagement_rate": 0.0176
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\017_Jo_Pinay_🌸_UGC_&_Beauty_2100000_7640326014765190413",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\017_Jo_Pinay_🌸_UGC_&_Beauty_2100000_7640326014765190413\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\017_Jo_Pinay_🌸_UGC_&_Beauty_2100000_7640326014765190413\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "ready",
+        "error_reason": "",
+        "skip_reason": "",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_018",
+      "video_id": "video_018",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@mosseru.royaljelly/video/7640090648925834503",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 18
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\018_Mosseru_Royal_Jelly_2100000_7640090648925834503\\018_Mosseru_Royal_Jelly_2100000_7640090648925834503.m4a",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 281.941791,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Mosseru Royal Jelly",
+        "creator_id": "mosseru.royaljelly",
+        "profile_url": "https://www.tiktok.com/@mosseru.royaljelly",
+        "avatar_url": "https://s.500fd.com/tt_author/5dd06e4ab92dfcf580bca2828e0f4633~tplv-tiktokx-cropcenter:100:100.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 78885
+      },
+      "video_meta": {
+        "title": "YANG DITANYAIN 1 WARGA TIKTOK #fyp #produklokal #viral #kulitcerah #kulitbelang",
+        "publish_time": "2026-05-15 20:13",
+        "video_duration_raw": "00:00:44",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7640090648925834503",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/7588123837330867208"
+      },
+      "metrics": {
+        "play_count": 2100000,
+        "like_count": 44300,
+        "comment_count": 371,
+        "share_count": null,
+        "engagement_rate": 0.022000000000000002
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\018_Mosseru_Royal_Jelly_2100000_7640090648925834503",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\018_Mosseru_Royal_Jelly_2100000_7640090648925834503\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\018_Mosseru_Royal_Jelly_2100000_7640090648925834503\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_019",
+      "video_id": "video_019",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@jas_imutt/video/7640295252917587208",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 19
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\019_miera_jasmin_1900000_7640295252917587208\\019_miera_jasmin_1900000_7640295252917587208.m4a",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 47.777959,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "miera_jasmin",
+        "creator_id": "jas_imutt",
+        "profile_url": "https://www.tiktok.com/@jas_imutt",
+        "avatar_url": "https://s.500fd.com/tt_author/5436827dfbc6ca28e6b1a13453df5e08~tplv-tiktokx-cropcenter:100:100.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 14777
+      },
+      "video_meta": {
+        "title": "done ya tutorial alis  #fyppppppppppppppppppppppp #fyppagee #fypatuheuy #tutorialalis #creatorpemula",
+        "publish_time": "2026-05-16 09:27",
+        "video_duration_raw": "00:00:37",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7640295252917587208",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6561036682509828097"
+      },
+      "metrics": {
+        "play_count": 1900000,
+        "like_count": 129500,
+        "comment_count": 5849,
+        "share_count": null,
+        "engagement_rate": 0.0851
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\019_miera_jasmin_1900000_7640295252917587208",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\019_miera_jasmin_1900000_7640295252917587208\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\019_miera_jasmin_1900000_7640295252917587208\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_020",
+      "video_id": "video_020",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@yuniarwulandarii/video/7639668479687232786",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 20
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\020_yuniarwulandarii_1900000_7639668479687232786\\020_yuniarwulandarii_1900000_7639668479687232786.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 122.51425,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "yuniarwulandarii",
+        "creator_id": "yuniarwulandarii",
+        "profile_url": "https://www.tiktok.com/@yuniarwulandarii",
+        "avatar_url": "https://s.500fd.com/tt_author/f621526c2aabaaf672ca1cf23ea52770~tplv-tiktokx-cropcenter:720:720.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 979804
+      },
+      "video_meta": {
+        "title": "#fyp #trend #trending",
+        "publish_time": "2026-05-14 16:55",
+        "video_duration_raw": "00:02:02",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639668479687232786",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/7324251058724619269"
+      },
+      "metrics": {
+        "play_count": 1900000,
+        "like_count": 96700,
+        "comment_count": 535,
+        "share_count": null,
+        "engagement_rate": 0.0527
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\020_yuniarwulandarii_1900000_7639668479687232786",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\020_yuniarwulandarii_1900000_7639668479687232786\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\020_yuniarwulandarii_1900000_7639668479687232786\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_021",
+      "video_id": "video_021",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@roossell_/video/7639953226975972626",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 21
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\021_Cewek_Maduraa_1800000_7639953226975972626\\021_Cewek_Maduraa_1800000_7639953226975972626.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 18.651375,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Cewek Maduraa",
+        "creator_id": "roossell_",
+        "profile_url": "https://www.tiktok.com/@roossell_",
+        "avatar_url": "https://s.500fd.com/tt_author/8871e1b80b1e4f807d8500369ec93760~tplv-tiktokx-cropcenter:720:720.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 301977
+      },
+      "video_meta": {
+        "title": "aduhh lekkk @ANASBOBY😝jaketnya lucu apalagi yg merah wkwk @Deliwafastore",
+        "publish_time": "2026-05-15 11:20",
+        "video_duration_raw": "00:00:18",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639953226975972626",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6730796872251048962"
+      },
+      "metrics": {
+        "play_count": 1800000,
+        "like_count": 85900,
+        "comment_count": 220,
+        "share_count": null,
+        "engagement_rate": 0.050199999999999995
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\021_Cewek_Maduraa_1800000_7639953226975972626",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\021_Cewek_Maduraa_1800000_7639953226975972626\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\021_Cewek_Maduraa_1800000_7639953226975972626\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_022",
+      "video_id": "video_022",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@minn.riviu/video/7639643104169004295",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 22
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\022_Minn_Thích_Ri_Viu_1800000_7639643104169004295\\022_Minn_Thích_Ri_Viu_1800000_7639643104169004295.m4a",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 203.543991,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Minn Thích Ri Viu",
+        "creator_id": "minn.riviu",
+        "profile_url": "https://www.tiktok.com/@minn.riviu",
+        "avatar_url": "https://s.500fd.com/tt_author/747a4a41ec73070792df2e6c73966f79.jpeg",
+        "country": "VN",
+        "category": "美妆",
+        "followers": 25240
+      },
+      "video_meta": {
+        "title": "Ta nói nó thơm ✨💕 #aikomi #lotoahuong #lovenose #lotoahuonglovenose #minnriviu",
+        "publish_time": "2026-05-14 15:17",
+        "video_duration_raw": "00:00:33",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639643104169004295",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/7367757866130129928"
+      },
+      "metrics": {
+        "play_count": 1800000,
+        "like_count": 4112,
+        "comment_count": 56,
+        "share_count": null,
+        "engagement_rate": 0.0024
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\022_Minn_Thích_Ri_Viu_1800000_7639643104169004295",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\022_Minn_Thích_Ri_Viu_1800000_7639643104169004295\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\022_Minn_Thích_Ri_Viu_1800000_7639643104169004295\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_023",
+      "video_id": "video_023",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@mimibonsplans/video/7639293337169595681",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 23
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\023_Mimi_Bons_Plans_🤍🎀_1600000_7639293337169595681\\023_Mimi_Bons_Plans_🤍🎀_1600000_7639293337169595681.mp4",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 64.766667,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Mimi Bons Plans 🤍🎀",
+        "creator_id": "mimibonsplans",
+        "profile_url": "https://www.tiktok.com/@mimibonsplans",
+        "avatar_url": "https://s.500fd.com/tt_author/014df38469d2828fd4f41c697edc65af~tplv-tiktokx-cropcenter:100:100.jpeg",
+        "country": "FR",
+        "category": "美妆",
+        "followers": 18295
+      },
+      "video_meta": {
+        "title": "#mousseepilatoire #mousse #creme #epilation #tiktok",
+        "publish_time": "2026-05-15 23:00",
+        "video_duration_raw": "00:01:04",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639293337169595681",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/7420786522804438048"
+      },
+      "metrics": {
+        "play_count": 1600000,
+        "like_count": 4938,
+        "comment_count": 23,
+        "share_count": null,
+        "engagement_rate": 0.0034000000000000002
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\023_Mimi_Bons_Plans_🤍🎀_1600000_7639293337169595681",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\023_Mimi_Bons_Plans_🤍🎀_1600000_7639293337169595681\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\023_Mimi_Bons_Plans_🤍🎀_1600000_7639293337169595681\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "ready",
+        "error_reason": "",
+        "skip_reason": "",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_024",
+      "video_id": "video_024",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@delvirasaskia/video/7639976741628366100",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 24
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\024_delviraaskia_1600000_7639976741628366100\\024_delviraaskia_1600000_7639976741628366100.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 70.530563,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "delviraaskia",
+        "creator_id": "delvirasaskia",
+        "profile_url": "https://www.tiktok.com/@delvirasaskia",
+        "avatar_url": "https://s.500fd.com/tt_author/a42de810bb3c3beba3e805aa49fafbc1~c5_300x300.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 4471787
+      },
+      "video_meta": {
+        "title": "Kriuk banget suka🤤",
+        "publish_time": "2026-05-15 12:51",
+        "video_duration_raw": "00:01:10",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639976741628366100",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6791801425045292033"
+      },
+      "metrics": {
+        "play_count": 1600000,
+        "like_count": 62400,
+        "comment_count": 406,
+        "share_count": null,
+        "engagement_rate": 0.0441
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\024_delviraaskia_1600000_7639976741628366100",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\024_delviraaskia_1600000_7639976741628366100\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\024_delviraaskia_1600000_7639976741628366100\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_025",
+      "video_id": "video_025",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@bioderma_vietnam/video/7639750040013081863",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 25
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\025_Bioderma_Vietnam_1600000_7639750040013081863\\025_Bioderma_Vietnam_1600000_7639750040013081863.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 77.426938,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Bioderma Vietnam",
+        "creator_id": "bioderma_vietnam",
+        "profile_url": "https://www.tiktok.com/@bioderma_vietnam",
+        "avatar_url": "https://s.500fd.com/tt_author/80d726ac3bbd7c7c73c5e0bcc86d48a7~tplv-tiktokx-cropcenter:1080:1080.jpeg",
+        "country": "VN",
+        "category": "美妆",
+        "followers": 147549
+      },
+      "video_meta": {
+        "title": "Photoderm Xdefense: khi chống nắng không chỉ là chống tia UV Hội thảo Khoa học: Chiến Lược Tiên Phong Bảo Vệ Da Trước Ánh Sáng Và Ô Nhiễm đã nhận được sự quan tâm đặc biệt từ đội ngũ chuyên gia da liễu nhờ cách tiếp cận chuyên sâu và chuẩn xác về bảo vệ da hiện đại. Qua góc nhìn chuyên môn, các bác sĩ khẳng định: Chống nắng ngày nay không dừng lại ở việc ngăn chặn tia UV mà còn bảo vệ đến cấp độ tế bào trước các chất gây oxy hóa. Photoderm XDefense là giải pháp bảo vệ da toàn diện với: 🔬 Phức hợp màng lọc hiệu suất cao: Hạn chế tác động của 5 loại tia gây hại và ô nhiễm, đồng thời duy trì hàng rào bảo vệ da. 🧬 Công nghệ Detox độc quyền: Chống oxy hóa mạnh mẽ & kích hoạt cơ chế giải độc nội sinh, hỗ trợ làn da tự phục hồi từ bên trong. Cùng lắng nghe những chia sẻ tâm huyết từ các chuyên gia da liễu về bước tiến đột phá này nhé! 👉 Mua ngay tại giỏ hàng TikTok Shop! BIODERMA. ĐÁNH THỨC TRÍ TUỆ LÀN DA. TIÊN PHONG ỨNG DỤNG ECOBIOLOGY – PHƯƠNG THỨC MÔ PHỎNG SINH HỌC LÀN DA. #BiodermaVietnam #Ecobiology #PhotodermXDefense #KhienXtanghinh #OutTrinhRangRo",
+        "publish_time": "2026-05-14 22:12",
+        "video_duration_raw": "00:01:17",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639750040013081863",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6948068581372445698"
+      },
+      "metrics": {
+        "play_count": 1600000,
+        "like_count": 293,
+        "comment_count": 0,
+        "share_count": null,
+        "engagement_rate": 0.0001
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\025_Bioderma_Vietnam_1600000_7639750040013081863",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\025_Bioderma_Vietnam_1600000_7639750040013081863\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\025_Bioderma_Vietnam_1600000_7639750040013081863\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_026",
+      "video_id": "video_026",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@joyceknf/video/7640358280224656658",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 26
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\026_joyce_knf_1500000_7640358280224656658\\026_joyce_knf_1500000_7640358280224656658.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 115.826938,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "joyce_knf",
+        "creator_id": "joyceknf",
+        "profile_url": "https://www.tiktok.com/@joyceknf",
+        "avatar_url": "https://s.500fd.com/tt_author/a0a7547d034d97ac85669d17dfbe244f~tplv-tiktokx-cropcenter:720:720.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 3825986
+      },
+      "video_meta": {
+        "title": "SUAMI MAU MUAT GAK PAMIT ISTRI DULU !! Yok cek keranjang kuning siapa tau kalian dapet voucher subsidi harga murah tinggal 70rb dapat 6 botol, cusss co dikeranjang kuning",
+        "publish_time": "2026-05-16 13:32",
+        "video_duration_raw": "00:01:55",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7640358280224656658",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/7007565556015973378"
+      },
+      "metrics": {
+        "play_count": 1500000,
+        "like_count": 16700,
+        "comment_count": 127,
+        "share_count": null,
+        "engagement_rate": 0.0113
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\026_joyce_knf_1500000_7640358280224656658",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\026_joyce_knf_1500000_7640358280224656658\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\026_joyce_knf_1500000_7640358280224656658\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_027",
+      "video_id": "video_027",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@soph.h32/video/7639410880446205206",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 27
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\027_Soph_H_✈️_1453268_7639410880446205206\\027_Soph_H_✈️_1453268_7639410880446205206.mp4",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 141.766667,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "has_audio": false
+      },
+      "creator": {
+        "nickname": "Soph H ✈️",
+        "creator_id": "soph.h32",
+        "profile_url": "https://www.tiktok.com/@soph.h32",
+        "avatar_url": "https://s.500fd.com/tt_author/c33ba3d03d7e3a8567554d432873f2b8~tplv-tiktokx-cropcenter:720:720.jpeg",
+        "country": "GB",
+        "category": "美妆",
+        "followers": 25032
+      },
+      "video_meta": {
+        "title": "This machine has just been the best! @SPZTJK-DE #slushies #slushy #tiktokmademebuyit #gadget #slushymaker",
+        "publish_time": "2026-05-14 00:16",
+        "video_duration_raw": "00:02:21",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639410880446205206",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/7347754548889666593"
+      },
+      "metrics": {
+        "play_count": 1453268,
+        "like_count": 26223,
+        "comment_count": 267,
+        "share_count": null,
+        "engagement_rate": 0.018799999999999997
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\027_Soph_H_✈️_1453268_7639410880446205206",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\027_Soph_H_✈️_1453268_7639410880446205206\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\027_Soph_H_✈️_1453268_7639410880446205206\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "ready",
+        "error_reason": "",
+        "skip_reason": "",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_028",
+      "video_id": "video_028",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@dictionarei/video/7639608641628163336",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 28
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\028_Reizuka_Ari_1400000_7639608641628163336\\028_Reizuka_Ari_1400000_7639608641628163336.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 127.346938,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Reizuka Ari",
+        "creator_id": "dictionarei",
+        "profile_url": "https://www.tiktok.com/@dictionarei",
+        "avatar_url": "https://s.500fd.com/tt_author/587dc337a1ad568668f289e8ab20cf8f~tplv-tiktokx-cropcenter:720:720.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 8937471
+      },
+      "video_meta": {
+        "title": "emng usaha nya ada banget beb.. sesuai lah sama hasil 😭👋🏻 #laushinecollaboost #laushine",
+        "publish_time": "2026-05-14 13:03",
+        "video_duration_raw": "00:02:07",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639608641628163336",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6808959441438770178"
+      },
+      "metrics": {
+        "play_count": 1400000,
+        "like_count": 58800,
+        "comment_count": 913,
+        "share_count": null,
+        "engagement_rate": 0.0437
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\028_Reizuka_Ari_1400000_7639608641628163336",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\028_Reizuka_Ari_1400000_7639608641628163336\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\028_Reizuka_Ari_1400000_7639608641628163336\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_029",
+      "video_id": "video_029",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@sr2796_/video/7639958769601891604",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 29
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\029_Papi_kingkong_&_mami_💦_1400000_7639958769601891604\\029_Papi_kingkong_&_mami_💦_1400000_7639958769601891604.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 196.937125,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Papi kingkong & mami 💦",
+        "creator_id": "sr2796_",
+        "profile_url": "https://www.tiktok.com/@sr2796_",
+        "avatar_url": "https://s.500fd.com/tt_author/fa4140b9762faad7639e10f517193624~tplv-tiktokx-cropcenter:100:100.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 844818
+      },
+      "video_meta": {
+        "title": "aww 😒 masyaknya sambil pakai korset ya mami 😂💃 @sculpt.id",
+        "publish_time": "2026-05-15 11:42",
+        "video_duration_raw": "00:03:16",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639958769601891604",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6779184076425282561"
+      },
+      "metrics": {
+        "play_count": 1400000,
+        "like_count": 26500,
+        "comment_count": 128,
+        "share_count": null,
+        "engagement_rate": 0.0192
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\029_Papi_kingkong_&_mami_💦_1400000_7639958769601891604",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\029_Papi_kingkong_&_mami_💦_1400000_7639958769601891604\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\029_Papi_kingkong_&_mami_💦_1400000_7639958769601891604\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_030",
+      "video_id": "video_030",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@maximo.shop93/video/7639714617526209800",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 30
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\030_MAXIMO_SHOP_1300000_7639714617526209800\\030_MAXIMO_SHOP_1300000_7639714617526209800.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 27.872625,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "MAXIMO SHOP",
+        "creator_id": "maximo.shop93",
+        "profile_url": "https://www.tiktok.com/@maximo.shop93",
+        "avatar_url": "https://s.500fd.com/tt_author/221ff4b0f56d792029b733810dcd0aeb~tplv-tiktokx-cropcenter:100:100.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 14014
+      },
+      "video_meta": {
+        "title": "#tripod #tripodbluetooth #tongsis #tongsisbluetooth #magsafe",
+        "publish_time": "2026-05-14 19:54",
+        "video_duration_raw": "00:00:27",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639714617526209800",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/7549107281389356050"
+      },
+      "metrics": {
+        "play_count": 1300000,
+        "like_count": 6784,
+        "comment_count": 137,
+        "share_count": null,
+        "engagement_rate": 0.0067
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\030_MAXIMO_SHOP_1300000_7639714617526209800",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\030_MAXIMO_SHOP_1300000_7639714617526209800\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\030_MAXIMO_SHOP_1300000_7639714617526209800\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_031",
+      "video_id": "video_031",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@cilver_with_a_c/video/7640250803760008461",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 31
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\031_Cilver_with_a_©️_1300000_7640250803760008461\\031_Cilver_with_a_©️_1300000_7640250803760008461.mp4",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 27.700998,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Cilver with a ©️",
+        "creator_id": "cilver_with_a_c",
+        "profile_url": "https://www.tiktok.com/@cilver_with_a_c",
+        "avatar_url": "https://s.500fd.com/tt_author/04bc2267539254eea0c1d1492a363c81~tplv-tiktokx-cropcenter:300:300.jpeg",
+        "country": "US",
+        "category": "美妆",
+        "followers": 122779
+      },
+      "video_meta": {
+        "title": "the right products with the right ingredients is 🔑 #flashwater #enjuaguebucal #oralhealth #tiktokshopdealsforyou",
+        "publish_time": "2026-05-16 14:49",
+        "video_duration_raw": "00:00:27",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7640250803760008461",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/7409741881574638634"
+      },
+      "metrics": {
+        "play_count": 1300000,
+        "like_count": 6720,
+        "comment_count": 32,
+        "share_count": null,
+        "engagement_rate": 0.0052
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\031_Cilver_with_a_©️_1300000_7640250803760008461",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\031_Cilver_with_a_©️_1300000_7640250803760008461\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\031_Cilver_with_a_©️_1300000_7640250803760008461\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "ready",
+        "error_reason": "",
+        "skip_reason": "",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_032",
+      "video_id": "video_032",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@yqian6/video/7639596505241816341",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 32
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\032_YQian_1300000_7639596505241816341\\032_YQian_1300000_7639596505241816341.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 20.662813,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "YQian",
+        "creator_id": "yqian6",
+        "profile_url": "https://www.tiktok.com/@yqian6",
+        "avatar_url": "https://s.500fd.com/tt_author/9eeef25f900ac2f7c2801b4853a7ce1b~tplv-tiktokx-cropcenter:100:100.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 37664
+      },
+      "video_meta": {
+        "title": "#bulumatapalsu",
+        "publish_time": "2026-05-14 12:16",
+        "video_duration_raw": "00:00:20",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639596505241816341",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6869259662429881346"
+      },
+      "metrics": {
+        "play_count": 1300000,
+        "like_count": 16400,
+        "comment_count": 82,
+        "share_count": null,
+        "engagement_rate": 0.0132
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\032_YQian_1300000_7639596505241816341",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\032_YQian_1300000_7639596505241816341\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\032_YQian_1300000_7639596505241816341\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_033",
+      "video_id": "video_033",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@laneige_id/video/7641076129268288784",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 33
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\033_Laneige_Indonesia_Official_1300000_7641076129268288784\\033_Laneige_Indonesia_Official_1300000_7641076129268288784.m4a",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 57.3,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Laneige Indonesia Official",
+        "creator_id": "laneige_id",
+        "profile_url": "https://www.tiktok.com/@laneige_id",
+        "avatar_url": "https://s.500fd.com/tt_author/953224f9f21489f3216c8166a727c764~tplv-tiktokx-cropcenter:300:300.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 647413
+      },
+      "video_meta": {
+        "title": "✨LANEIGE BRAND DAY DEALS✨  Saatnya stock up skincare favorites kamu: - SAVE up to 60% OFF - ⁠Voucher hingga 80K 🎟️ - Extra gift worth up to 960K 🎁✨ 🔔YUK JOIN LIVE SEKARANG!🔔 #Laneige #LaneigeID #Kbeauty",
+        "publish_time": "2026-05-18 11:58",
+        "video_duration_raw": "00:00:12",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7641076129268288784",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6933112289071744002"
+      },
+      "metrics": {
+        "play_count": 1300000,
+        "like_count": 832,
+        "comment_count": 1,
+        "share_count": null,
+        "engagement_rate": 0.0006
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\033_Laneige_Indonesia_Official_1300000_7641076129268288784",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\033_Laneige_Indonesia_Official_1300000_7641076129268288784\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\033_Laneige_Indonesia_Official_1300000_7641076129268288784\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_034",
+      "video_id": "video_034",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@krisnia.ely/video/7640263364509207829",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 34
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\034_Krisnia_Ely_1300000_7640263364509207829\\034_Krisnia_Ely_1300000_7640263364509207829.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 22.804875,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Krisnia Ely",
+        "creator_id": "krisnia.ely",
+        "profile_url": "https://www.tiktok.com/@krisnia.ely",
+        "avatar_url": "https://s.500fd.com/tt_author/cab7377151f542bb50de7d222072b6d6.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 33238
+      },
+      "video_meta": {
+        "title": "WAHHHH WAH WAAAHHHH 😭😍👌",
+        "publish_time": "2026-05-16 07:24",
+        "video_duration_raw": "00:00:22",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7640263364509207829",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/116176962900971520"
+      },
+      "metrics": {
+        "play_count": 1300000,
+        "like_count": 9952,
+        "comment_count": 80,
+        "share_count": null,
+        "engagement_rate": 0.008
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\034_Krisnia_Ely_1300000_7640263364509207829",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\034_Krisnia_Ely_1300000_7640263364509207829\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\034_Krisnia_Ely_1300000_7640263364509207829\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_035",
+      "video_id": "video_035",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@aienloyy/video/7640103309180882196",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 35
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\035_AIENLOYY_1300000_7640103309180882196\\035_AIENLOYY_1300000_7640103309180882196.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 59.141188,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "AIENLOYY",
+        "creator_id": "aienloyy",
+        "profile_url": "https://www.tiktok.com/@aienloyy",
+        "avatar_url": "https://s.500fd.com/tt_author/1e4918afda32bd32c4bc62e827bb3846.jpeg",
+        "country": "MY",
+        "category": "美妆",
+        "followers": 307448
+      },
+      "video_meta": {
+        "title": "Berkilat satu muka",
+        "publish_time": "2026-05-15 21:02",
+        "video_duration_raw": "00:00:59",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7640103309180882196",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6544523319453958145"
+      },
+      "metrics": {
+        "play_count": 1300000,
+        "like_count": 14400,
+        "comment_count": 754,
+        "share_count": null,
+        "engagement_rate": 0.0345
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\035_AIENLOYY_1300000_7640103309180882196",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\035_AIENLOYY_1300000_7640103309180882196\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\035_AIENLOYY_1300000_7640103309180882196\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_036",
+      "video_id": "video_036",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@luongquynhnhu148/video/7639602020621503764",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 36
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\036_Lương_Quỳnh_Như_🍊_1300000_7639602020621503764\\036_Lương_Quỳnh_Như_🍊_1300000_7639602020621503764.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 121.103625,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Lương Quỳnh Như 🍊",
+        "creator_id": "luongquynhnhu148",
+        "profile_url": "https://www.tiktok.com/@luongquynhnhu148",
+        "avatar_url": "https://s.500fd.com/tt_author/2807f0c1dbddbdaf09fc49f5509ba75c~tplv-tiktokx-cropcenter:720:720.jpeg",
+        "country": "VN",
+        "category": "美妆",
+        "followers": 1439066
+      },
+      "video_meta": {
+        "title": "Không nhân dịp gì đặc biệt cả , chỉ là 1 ngày bình thường , bên cạnh người mình ….  #ULucky #quatangnguoiyeu #quatangbangai #tinhyeu",
+        "publish_time": "2026-05-14 12:37",
+        "video_duration_raw": "00:01:18",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639602020621503764",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6565039796958658561"
+      },
+      "metrics": {
+        "play_count": 1300000,
+        "like_count": 53700,
+        "comment_count": 770,
+        "share_count": null,
+        "engagement_rate": 0.0441
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\036_Lương_Quỳnh_Như_🍊_1300000_7639602020621503764",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\036_Lương_Quỳnh_Như_🍊_1300000_7639602020621503764\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\036_Lương_Quỳnh_Như_🍊_1300000_7639602020621503764\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_037",
+      "video_id": "video_037",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@bucinskincare_2/video/7640617671712607495",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 37
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\037_EMMA_1200000_7640617671712607495\\037_EMMA_1200000_7640617671712607495.m4a",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 30,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "EMMA",
+        "creator_id": "bucinskincare_2",
+        "profile_url": "https://www.tiktok.com/@bucinskincare_2",
+        "avatar_url": "https://s.500fd.com/tt_author/1a80918199aea4137266f65815839b72~tplv-tiktokx-cropcenter:720:720.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 14583
+      },
+      "video_meta": {
+        "title": "Mau jenis bulumata apa aja ada disini, sesuaikan aja deh sama selera kalian 👏🏻 . #bulumatapalsu #fakelashes #eyelashes #lashes #bulumatamilan",
+        "publish_time": "2026-05-17 06:19",
+        "video_duration_raw": "00:00:10",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7640617671712607495",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6845613010250449922"
+      },
+      "metrics": {
+        "play_count": 1200000,
+        "like_count": 14700,
+        "comment_count": 59,
+        "share_count": null,
+        "engagement_rate": 0.0132
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\037_EMMA_1200000_7640617671712607495",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\037_EMMA_1200000_7640617671712607495\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\037_EMMA_1200000_7640617671712607495\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_038",
+      "video_id": "video_038",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@findsbyjayslen/video/7639828123093044510",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 38
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\038_contentbyjayslen_1200000_7639828123093044510\\038_contentbyjayslen_1200000_7639828123093044510.mp4",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 82.433333,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "contentbyjayslen",
+        "creator_id": "findsbyjayslen",
+        "profile_url": "https://www.tiktok.com/@findsbyjayslen",
+        "avatar_url": "https://s.500fd.com/tt_author/ca8e9e82db6b1182974fdd9a0e4cc443~tplv-tiktokx-cropcenter:1080:1080.jpeg",
+        "country": "US",
+        "category": "美妆",
+        "followers": 99095
+      },
+      "video_meta": {
+        "title": "",
+        "publish_time": "2026-05-15 03:15",
+        "video_duration_raw": "00:01:22",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639828123093044510",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/7417313343592350762"
+      },
+      "metrics": {
+        "play_count": 1200000,
+        "like_count": 22400,
+        "comment_count": 154,
+        "share_count": null,
+        "engagement_rate": 0.019
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\038_contentbyjayslen_1200000_7639828123093044510",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\038_contentbyjayslen_1200000_7639828123093044510\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\038_contentbyjayslen_1200000_7639828123093044510\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "ready",
+        "error_reason": "",
+        "skip_reason": "",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_039",
+      "video_id": "video_039",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@kencanahati/video/7640094725290200328",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 39
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\039_Kencana_Hati_1200000_7640094725290200328\\039_Kencana_Hati_1200000_7640094725290200328.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 18.102813,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Kencana Hati",
+        "creator_id": "kencanahati",
+        "profile_url": "https://www.tiktok.com/@kencanahati",
+        "avatar_url": "https://s.500fd.com/tt_author/daeffd3a13012755b0e2f6f3820db394~tplv-tiktokx-cropcenter:100:100.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 40698
+      },
+      "video_meta": {
+        "title": "Wardah promo buy 2 get 3 !! #promostaylock #WardahLipPaddock #wardahstaylocklipmatte #wardahglastingamna #ownyourfinish",
+        "publish_time": "2026-05-15 20:29",
+        "video_duration_raw": "00:00:18",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7640094725290200328",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/7065622281066677275"
+      },
+      "metrics": {
+        "play_count": 1200000,
+        "like_count": 246,
+        "comment_count": 2,
+        "share_count": null,
+        "engagement_rate": 0.0002
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\039_Kencana_Hati_1200000_7640094725290200328",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\039_Kencana_Hati_1200000_7640094725290200328\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\039_Kencana_Hati_1200000_7640094725290200328\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_040",
+      "video_id": "video_040",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@madebymitchell/video/7640177457429056790",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 40
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\040_🇬🇧MADEBYMITCHELL🇬🇧_1200000_7640177457429056790\\040_🇬🇧MADEBYMITCHELL🇬🇧_1200000_7640177457429056790.mp4",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 85.633741,
+        "resolution": "1080x1920",
+        "fps": 60.0,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "🇬🇧MADEBYMITCHELL🇬🇧",
+        "creator_id": "madebymitchell",
+        "profile_url": "https://www.tiktok.com/@madebymitchell",
+        "avatar_url": "https://s.500fd.com/tt_author/e936ecf40b6c5ed1c15b78706046ca94~tplv-tiktokx-cropcenter:720:720.jpeg",
+        "country": "GB",
+        "category": "美妆",
+        "followers": 1229707
+      },
+      "video_meta": {
+        "title": "this whole bundle is £22 rn!!! 😏 #madebymitchell #smokeyeye #makeup #mua #eyeshadow",
+        "publish_time": "2026-05-16 01:50",
+        "video_duration_raw": "00:01:25",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7640177457429056790",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6836387941947573254"
+      },
+      "metrics": {
+        "play_count": 1200000,
+        "like_count": 8063,
+        "comment_count": 102,
+        "share_count": null,
+        "engagement_rate": 0.0069
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\040_🇬🇧MADEBYMITCHELL🇬🇧_1200000_7640177457429056790",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\040_🇬🇧MADEBYMITCHELL🇬🇧_1200000_7640177457429056790\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\040_🇬🇧MADEBYMITCHELL🇬🇧_1200000_7640177457429056790\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "ready",
+        "error_reason": "",
+        "skip_reason": "",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_041",
+      "video_id": "video_041",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@chloeferryofficial/video/7639422962545724694",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 41
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\041_Chloe_Ferry_1100000_7639422962545724694\\041_Chloe_Ferry_1100000_7639422962545724694.mp4",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 45.9,
+        "resolution": "1080x1920",
+        "fps": 60.0,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Chloe Ferry",
+        "creator_id": "chloeferryofficial",
+        "profile_url": "https://www.tiktok.com/@chloeferryofficial",
+        "avatar_url": "https://s.500fd.com/tt_author/1f97214cda6f00323ed6014337579a2d~c5_720x720.webp",
+        "country": "GB",
+        "category": "美妆",
+        "followers": 1250990
+      },
+      "video_meta": {
+        "title": "I’m obsessed with this zero blackhead clay mask from @medicube UK just INSANE!  Get an exclusive discount from me below 👇  KBEAUTY is HOT right now 🔥",
+        "publish_time": "2026-05-14 01:02",
+        "video_duration_raw": "00:00:45",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639422962545724694",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6794767752013087750"
+      },
+      "metrics": {
+        "play_count": 1100000,
+        "like_count": 5694,
+        "comment_count": 44,
+        "share_count": null,
+        "engagement_rate": 0.0053
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\041_Chloe_Ferry_1100000_7639422962545724694",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\041_Chloe_Ferry_1100000_7639422962545724694\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\041_Chloe_Ferry_1100000_7639422962545724694\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "ready",
+        "error_reason": "",
+        "skip_reason": "",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_042",
+      "video_id": "video_042",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@waldyaurora96/video/7640326859632250133",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 42
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\042_Waldy_Aurora96✨_1100000_7640326859632250133\\042_Waldy_Aurora96✨_1100000_7640326859632250133.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 32.104438,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Waldy Aurora96✨",
+        "creator_id": "waldyaurora96",
+        "profile_url": "https://www.tiktok.com/@waldyaurora96",
+        "avatar_url": "https://s.500fd.com/tt_author/4bcddedf601f94b14e185d89b7cf4420~c5_720x720.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 118914
+      },
+      "video_meta": {
+        "title": "sumpah bagus banget  #makarizo #makarizohairenergy",
+        "publish_time": "2026-05-16 11:30",
+        "video_duration_raw": "00:00:32",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7640326859632250133",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6655137242947108865"
+      },
+      "metrics": {
+        "play_count": 1100000,
+        "like_count": 3759,
+        "comment_count": 81,
+        "share_count": null,
+        "engagement_rate": 0.0037
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\042_Waldy_Aurora96✨_1100000_7640326859632250133",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\042_Waldy_Aurora96✨_1100000_7640326859632250133\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\042_Waldy_Aurora96✨_1100000_7640326859632250133\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_043",
+      "video_id": "video_043",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@officialhanasui/video/7638817908436569351",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 43
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\043_Hanasui_Official_1100000_7638817908436569351\\043_Hanasui_Official_1100000_7638817908436569351.m4a",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 30.8,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Hanasui Official",
+        "creator_id": "officialhanasui",
+        "profile_url": "https://www.tiktok.com/@officialhanasui",
+        "avatar_url": "https://s.500fd.com/tt_author/accf7fa3350477a1e8e6ab645d2731e9~tplv-tiktokx-cropcenter:720:720.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 2374441
+      },
+      "video_meta": {
+        "title": "Sekali swipe di pipi, jadi fresh seharian 😳. Terdapat 4 shades blush on berbagai undertone. Jangan lupa checkout di keranjang kuning, ya!  #Hanasui #HanasuiMakeup #BlushOnHanasui #BlushOnViral #CantikMuHanasui",
+        "publish_time": "2026-05-14 20:00",
+        "video_duration_raw": "00:00:14",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7638817908436569351",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6870675417658196994"
+      },
+      "metrics": {
+        "play_count": 1100000,
+        "like_count": 319,
+        "comment_count": 4,
+        "share_count": null,
+        "engagement_rate": 0.0003
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\043_Hanasui_Official_1100000_7638817908436569351",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\043_Hanasui_Official_1100000_7638817908436569351\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\043_Hanasui_Official_1100000_7638817908436569351\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_044",
+      "video_id": "video_044",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@nurericqa/video/7639690507068689671",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 44
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\044_nurericqa_1100000_7639690507068689671\\044_nurericqa_1100000_7639690507068689671.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 38.765688,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "nurericqa",
+        "creator_id": "nurericqa",
+        "profile_url": "https://www.tiktok.com/@nurericqa",
+        "avatar_url": "https://s.500fd.com/tt_author/9817da328bc4a285bb85a08df56179bb~tplv-tiktokx-cropcenter:720:720.jpeg",
+        "country": "MY",
+        "category": "美妆",
+        "followers": 475342
+      },
+      "video_meta": {
+        "title": "BEST",
+        "publish_time": "2026-05-14 18:21",
+        "video_duration_raw": "00:00:38",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639690507068689671",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/7190725605431886875"
+      },
+      "metrics": {
+        "play_count": 1100000,
+        "like_count": 14200,
+        "comment_count": 183,
+        "share_count": null,
+        "engagement_rate": 0.0178
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\044_nurericqa_1100000_7639690507068689671",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\044_nurericqa_1100000_7639690507068689671\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\044_nurericqa_1100000_7639690507068689671\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_045",
+      "video_id": "video_045",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@joaorochaoff/video/7639441336440982816",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 45
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\045_Joao_Rocha_1000000_7639441336440982816\\045_Joao_Rocha_1000000_7639441336440982816.mp4",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 93.566667,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Joao Rocha",
+        "creator_id": "joaorochaoff",
+        "profile_url": "https://www.tiktok.com/@joaorochaoff",
+        "avatar_url": "https://s.500fd.com/tt_author/a5b6235fe9d05cf098a15e4e03adb042~tplv-tiktokx-cropcenter:720:720.webp",
+        "country": "FR",
+        "category": "美妆",
+        "followers": 31167
+      },
+      "video_meta": {
+        "title": "J’ai galéré 6 mois avec des sapins qui durent 2 jours et sentent le produit chimique. Là j’ai trouvé : 20 flacons naturels solubles dans l’eau, rechargeable, 3 intensités. 22 balles, et c’est rentabilisé en 2 mois face aux désodorisants jetables. Lien dans le panier 👇 #tiktokshop #voiture #astuce #parfum #ecologique",
+        "publish_time": "2026-05-14 02:14",
+        "video_duration_raw": "00:01:33",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639441336440982816",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/7290581965772784672"
+      },
+      "metrics": {
+        "play_count": 1000000,
+        "like_count": 1652,
+        "comment_count": 54,
+        "share_count": null,
+        "engagement_rate": 0.0019
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\045_Joao_Rocha_1000000_7639441336440982816",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\045_Joao_Rocha_1000000_7639441336440982816\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\045_Joao_Rocha_1000000_7639441336440982816\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "ready",
+        "error_reason": "",
+        "skip_reason": "",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_046",
+      "video_id": "video_046",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@delvirasaskia/video/7639631482180439316",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 46
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\046_delviraaskia_1000000_7639631482180439316\\046_delviraaskia_1000000_7639631482180439316.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 42.475063,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "delviraaskia",
+        "creator_id": "delvirasaskia",
+        "profile_url": "https://www.tiktok.com/@delvirasaskia",
+        "avatar_url": "https://s.500fd.com/tt_author/a42de810bb3c3beba3e805aa49fafbc1~c5_300x300.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 4471787
+      },
+      "video_meta": {
+        "title": "Membalas @Kepo yang komen gaada like nya aku beliin😍",
+        "publish_time": "2026-05-14 14:32",
+        "video_duration_raw": "00:00:42",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639631482180439316",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6791801425045292033"
+      },
+      "metrics": {
+        "play_count": 1000000,
+        "like_count": 27900,
+        "comment_count": 14900,
+        "share_count": null,
+        "engagement_rate": 0.0433
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\046_delviraaskia_1000000_7639631482180439316",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\046_delviraaskia_1000000_7639631482180439316\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\046_delviraaskia_1000000_7639631482180439316\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_047",
+      "video_id": "video_047",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@notmanuelenriqueee/video/7639465886914563342",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 47
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\047_Manuel_Enrique_992100_7639465886914563342\\047_Manuel_Enrique_992100_7639465886914563342.mp4",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 15.300499,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Manuel Enrique",
+        "creator_id": "notmanuelenriqueee",
+        "profile_url": "https://www.tiktok.com/@notmanuelenriqueee",
+        "avatar_url": "https://s.500fd.com/tt_author/a92e3f13954399d6f66cfd7323f0401e~tplv-tiktokx-cropcenter:720:720.jpeg",
+        "country": "US",
+        "category": "美妆",
+        "followers": 41250
+      },
+      "video_meta": {
+        "title": "Am I moggin him?",
+        "publish_time": "2026-05-14 03:50",
+        "video_duration_raw": "00:00:15",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639465886914563342",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/7463650288139322414"
+      },
+      "metrics": {
+        "play_count": 992100,
+        "like_count": 8575,
+        "comment_count": 188,
+        "share_count": null,
+        "engagement_rate": 0.0089
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\047_Manuel_Enrique_992100_7639465886914563342",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\047_Manuel_Enrique_992100_7639465886914563342\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\047_Manuel_Enrique_992100_7639465886914563342\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "ready",
+        "error_reason": "",
+        "skip_reason": "",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_048",
+      "video_id": "video_048",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@lgmnanasca/video/7639542037330595079",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 48
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\048_LGMLarah_WFH_Mom_💻☕️_983000_7639542037330595079\\048_LGMLarah_WFH_Mom_💻☕️_983000_7639542037330595079.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 49.319125,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "LGMLarah | WFH Mom 💻☕️",
+        "creator_id": "lgmnanasca",
+        "profile_url": "https://www.tiktok.com/@lgmnanasca",
+        "avatar_url": "https://s.500fd.com/tt_author/dc49f67f73a3c5752abb277f54700815~tplv-tiktokx-cropcenter:720:720.jpeg",
+        "country": "PH",
+        "category": "美妆",
+        "followers": 30252
+      },
+      "video_meta": {
+        "title": "Hindi nanmawawalan ng kuryente ang wifi router namin, must have to for WFH like us! #avidus #backupelectricity #wifipowerbank #backupinternet #avidusupspowersupply",
+        "publish_time": "2026-05-14 08:44",
+        "video_duration_raw": "00:00:49",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639542037330595079",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/7013930023589544986"
+      },
+      "metrics": {
+        "play_count": 983000,
+        "like_count": 6781,
+        "comment_count": 124,
+        "share_count": null,
+        "engagement_rate": 0.0088
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\048_LGMLarah_WFH_Mom_💻☕️_983000_7639542037330595079",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\048_LGMLarah_WFH_Mom_💻☕️_983000_7639542037330595079\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\048_LGMLarah_WFH_Mom_💻☕️_983000_7639542037330595079\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_049",
+      "video_id": "video_049",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@dictionarei/video/7639693854957948181",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 49
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\049_Reizuka_Ari_973500_7639693854957948181\\049_Reizuka_Ari_973500_7639693854957948181.mp3",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 110.445688,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "Reizuka Ari",
+        "creator_id": "dictionarei",
+        "profile_url": "https://www.tiktok.com/@dictionarei",
+        "avatar_url": "https://s.500fd.com/tt_author/587dc337a1ad568668f289e8ab20cf8f~tplv-tiktokx-cropcenter:720:720.jpeg",
+        "country": "ID",
+        "category": "美妆",
+        "followers": 8937471
+      },
+      "video_meta": {
+        "title": "tim bikin sendiri atau beli jadi?",
+        "publish_time": "2026-05-14 18:34",
+        "video_duration_raw": "00:01:50",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7639693854957948181",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6808959441438770178"
+      },
+      "metrics": {
+        "play_count": 973500,
+        "like_count": 51500,
+        "comment_count": 234,
+        "share_count": null,
+        "engagement_rate": 0.055
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\049_Reizuka_Ari_973500_7639693854957948181",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\049_Reizuka_Ari_973500_7639693854957948181\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\049_Reizuka_Ari_973500_7639693854957948181\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    },
+    {
+      "analysis_task_id": "analysis_task_050",
+      "video_id": "video_050",
+      "source": {
+        "platform": "tiktok",
+        "original_url": "https://www.tiktok.com/@louisnone/video/7640411095861103880",
+        "source_type": "local_file",
+        "source_file": "D:\\Automation\\Fastmoss Data\\热门视频_20260521_111615.xlsx",
+        "source_row_index": 50
+      },
+      "media": {
+        "local_video_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\050_LOUISNONE_🍓_951500_7640411095861103880\\050_LOUISNONE_🍓_951500_7640411095861103880.m4a",
+        "media_type": "video",
+        "download_status": "success",
+        "duration": 203.543991,
+        "resolution": null,
+        "fps": null,
+        "has_audio": true
+      },
+      "creator": {
+        "nickname": "LOUISNONE 🍓",
+        "creator_id": "louisnone",
+        "profile_url": "https://www.tiktok.com/@louisnone",
+        "avatar_url": "https://s.500fd.com/tt_author/7e435aab99bcfa6996329de25c248f11~tplv-tiktokx-cropcenter:1080:1080.jpeg",
+        "country": "VN",
+        "category": "美妆",
+        "followers": 72754
+      },
+      "video_meta": {
+        "title": "Nhỏ xíu mà thơm chấn động #louisnone #review #nuochoakho #nuochoasap #nuochoasapkho",
+        "publish_time": "2026-05-16 16:57",
+        "video_duration_raw": "00:00:25",
+        "fastmoss_video_url": "https://www.fastmoss.com/zh/media-source/video/7640411095861103880",
+        "fastmoss_creator_url": "https://www.fastmoss.com/zh/influencer/detail/6838202511854650369"
+      },
+      "metrics": {
+        "play_count": 951500,
+        "like_count": 4756,
+        "comment_count": 61,
+        "share_count": null,
+        "engagement_rate": 0.0052
+      },
+      "product": {
+        "product_name": "",
+        "product_category": "",
+        "product_keywords": []
+      },
+      "metadata_files": {
+        "group_dir": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\050_LOUISNONE_🍓_951500_7640411095861103880",
+        "metadata_json_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\050_LOUISNONE_🍓_951500_7640411095861103880\\metadata.json",
+        "metadata_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\videos\\050_LOUISNONE_🍓_951500_7640411095861103880\\metadata.csv",
+        "index_csv_path": "D:\\Automation\\Video Acquisition\\fastmoss_video_downloader\\downloads\\热门视频_20260521_111615\\result\\download_result.csv"
+      },
+      "analysis_config": {
+        "language": "auto",
+        "ocr_enabled": true,
+        "asr_enabled": true,
+        "shot_segmentation_enabled": true,
+        "product_detection_enabled": true,
+        "hook_detection_enabled": true,
+        "target_output": "creative_analysis"
+      },
+      "status": {
+        "input_status": "analysis_skipped",
+        "error_reason": "audio_only_no_video",
+        "skip_reason": "audio_only_no_video",
+        "updated_at": "2026-05-21T06:45:50"
+      }
+    }
+  ]
+}
